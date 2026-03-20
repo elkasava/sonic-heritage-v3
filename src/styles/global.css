@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@layer reset, tokens, base, components, utilities;
+
+@layer tokens {
+  :root {
+    --heritage-black: #0A0A0A;
+    --heritage-charcoal: #1A1A1A;
+    --heritage-smoke: #2A2A2A;
+    --heritage-ember: #E84D1A;
+    --heritage-flame: #FF6B35;
+    --heritage-gold: #D4A847;
+    --heritage-palm: #1B6B3A;
+    --heritage-bone: #F5F0E8;
+    --heritage-sand: #E8DFD0;
+    --heritage-dust: #C4B89A;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer reset {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  img, video { max-width: 100%; display: block; }
+  button { font-family: inherit; }
+  a { color: inherit; }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--heritage-black);
+    color: var(--heritage-bone);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--heritage-ember);
+    color: white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--heritage-black);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--heritage-ember);
+    border-radius: 3px;
+  }
+}
